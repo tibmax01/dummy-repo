@@ -1,1 +1,3 @@
 Acesta este un fisier text.
+
+am lucrat la acest feature.
